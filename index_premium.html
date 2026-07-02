@@ -1,0 +1,19 @@
+<!DOCTYPE html><html lang='id'><head><meta charset='UTF-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>For Adek ❤️</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}body{min-height:100vh;display:flex;justify-content:center;align-items:center;background:linear-gradient(135deg,#ff9ecf,#ffd6e7);font-family:Arial,sans-serif;overflow:hidden}
+.card{z-index:2;width:92%;max-width:360px;padding:24px;border-radius:24px;background:rgba(255,255,255,.22);backdrop-filter:blur(14px);color:#fff;text-align:center;box-shadow:0 0 30px rgba(255,70,140,.45)}
+img{width:135px;height:135px;border-radius:50%;border:4px solid #fff;object-fit:cover;margin-bottom:14px;box-shadow:0 0 20px #fff}
+h2{margin:8px 0 12px}p{line-height:1.6}.heart,.spark{position:fixed;top:-30px;pointer-events:none;animation:fall linear forwards}
+@keyframes fall{to{transform:translateY(110vh)}}
+</style></head><body>
+<div class='card'>
+<img src='https://files.catbox.moe/qhvr7n.jpg'>
+<h2>Adeeeeeeeeeeeek ❤️</h2>
+<p>Makasiiihhh yaaa udah hadir di hidup abaaaaaaaaaaangggg. 🤍<br><br>Kalau adeeeeeeeek capeeee, sediiih, atau ngerasa sendirian... inget yaa, abaaaaaaaaaaangggg bakal selalu ada buat adeeeeeeeek. 🫂💗<br><br>I Love You So Much ❤️</p>
+</div>
+<audio id='music' autoplay loop><source src='https://files.catbox.moe/08no1l.mp3' type='audio/mpeg'></audio>
+<script>
+document.addEventListener('click',()=>music.play(),{once:true});
+setInterval(()=>{let e=document.createElement('div');e.className='heart';e.textContent='❤️';e.style.left=Math.random()*100+'vw';e.style.fontSize=(16+Math.random()*18)+'px';e.style.animationDuration=(4+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),7000);},220);
+setInterval(()=>{let e=document.createElement('div');e.className='spark';e.textContent='✨';e.style.left=Math.random()*100+'vw';e.style.fontSize=(10+Math.random()*10)+'px';e.style.animationDuration=(5+Math.random()*3)+'s';document.body.appendChild(e);setTimeout(()=>e.remove(),8000);},500);
+</script></body></html>
